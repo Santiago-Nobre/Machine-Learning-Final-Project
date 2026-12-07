@@ -1,0 +1,34 @@
+{
+ "model": "P4_gaussian_nb",
+ "owner": "P4",
+ "method": "predict_proba",
+ "threshold": 0.94,
+ "cv_f1_default": 0.31476780648051367,
+ "cv_f1_thr": 0.31621805021488353,
+ "cv_f1_thr_folds_mean": 0.3163305618906939,
+ "cv_f1_thr_folds_std": 0.006347838615839262,
+ "cv_f1_honest": 0.3163305618906939,
+ "cv_auc": 0.6851253754761304,
+ "test_f1": 0.31601081405827575,
+ "test_precision": 0.19120319883678663,
+ "test_recall": 0.9100346020761245,
+ "test_auc": 0.7029169869425664,
+ "test_predicted_fatal": 2751,
+ "cv_secs": 0.8,
+ "params": "GaussianNB, StandardScaler on the numbers",
+ "notes": "not a candidate",
+ "cv_folds": [
+  0.30504754937820044,
+  0.3228256741359666,
+  0.32131901840490795,
+  0.31811145510835914,
+  0.3143491124260355
+ ],
+ "cv_honest_folds": [
+  0.30504754937820044,
+  0.3228256741359666,
+  0.32131901840490795,
+  0.31811145510835914,
+  0.3143491124260355
+ ]
+}

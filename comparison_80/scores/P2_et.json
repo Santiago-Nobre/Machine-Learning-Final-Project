@@ -1,0 +1,34 @@
+{
+ "model": "P2_et",
+ "owner": "P2",
+ "method": "predict_proba",
+ "threshold": 0.57,
+ "cv_f1_default": 0.5062810400233713,
+ "cv_f1_thr": 0.5265336846066992,
+ "cv_f1_thr_folds_mean": 0.5265350147274633,
+ "cv_f1_thr_folds_std": 0.013115811117889278,
+ "cv_f1_honest": 0.5241974019655241,
+ "cv_auc": 0.8408090614240714,
+ "test_f1": 0.5340086830680174,
+ "test_precision": 0.458955223880597,
+ "test_recall": 0.6384083044982699,
+ "test_auc": 0.8534605759809039,
+ "test_predicted_fatal": 804,
+ "cv_secs": 9.0,
+ "params": "n_estimators=300, max_features=sqrt, min_samples_leaf=10, class_weight=balanced, max_depth=24",
+ "notes": "written by P3 for this comparison (Team Plan grid)",
+ "cv_folds": [
+  0.54510556621881,
+  0.5144995322731525,
+  0.5269230769230769,
+  0.509915014164306,
+  0.5362318840579711
+ ],
+ "cv_honest_folds": [
+  0.54510556621881,
+  0.5144995322731525,
+  0.5269230769230769,
+  0.49822695035460995,
+  0.5362318840579711
+ ]
+}

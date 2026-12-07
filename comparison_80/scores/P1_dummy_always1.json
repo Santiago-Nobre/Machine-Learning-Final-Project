@@ -1,0 +1,34 @@
+{
+ "model": "P1_dummy_always1",
+ "owner": "P1",
+ "method": "predict_proba",
+ "threshold": 0.05,
+ "cv_f1_default": 0.2908015603372342,
+ "cv_f1_thr": 0.2908015603372342,
+ "cv_f1_thr_folds_mean": 0.2908015289606042,
+ "cv_f1_thr_folds_std": 0.00020092694326993778,
+ "cv_f1_honest": 0.2908015289606042,
+ "cv_auc": 0.5,
+ "test_f1": 0.29089079013588326,
+ "test_precision": 0.1702002355712603,
+ "test_recall": 1.0,
+ "test_auc": 0.5,
+ "test_predicted_fatal": 3396,
+ "cv_secs": 0.3,
+ "params": "DummyClassifier(strategy='constant', constant=1)",
+ "notes": "the floor: predicts fatal for every accident",
+ "cv_folds": [
+  0.2906574394463668,
+  0.2906574394463668,
+  0.2911949685534591,
+  0.2907488986784141,
+  0.2907488986784141
+ ],
+ "cv_honest_folds": [
+  0.2906574394463668,
+  0.2906574394463668,
+  0.2911949685534591,
+  0.2907488986784141,
+  0.2907488986784141
+ ]
+}

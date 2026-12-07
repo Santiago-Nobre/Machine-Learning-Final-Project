@@ -1,0 +1,34 @@
+{
+ "model": "P4_multinomial_nb",
+ "owner": "P4",
+ "method": "predict_proba",
+ "threshold": 0.19,
+ "cv_f1_default": 0.4048739961229576,
+ "cv_f1_thr": 0.4878048780487805,
+ "cv_f1_thr_folds_mean": 0.48775959093878346,
+ "cv_f1_thr_folds_std": 0.013558116317082187,
+ "cv_f1_honest": 0.48259096147827324,
+ "cv_auc": 0.8155126575494925,
+ "test_f1": 0.4827586206896552,
+ "test_precision": 0.3677536231884058,
+ "test_recall": 0.7024221453287197,
+ "test_auc": 0.8185429308867119,
+ "test_predicted_fatal": 1104,
+ "cv_secs": 0.8,
+ "params": "MultinomialNB, MinMaxScaler on the numbers",
+ "notes": "not a candidate",
+ "cv_folds": [
+  0.5103766333589547,
+  0.4789594491201224,
+  0.4839968774395004,
+  0.4712121212121212,
+  0.4942528735632184
+ ],
+ "cv_honest_folds": [
+  0.505,
+  0.473421926910299,
+  0.4799357945425361,
+  0.4654895666131621,
+  0.48910751932536894
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "model": "P3_hgb_defaults",
+ "owner": "P3",
+ "method": "predict_proba",
+ "threshold": 0.59,
+ "cv_f1_default": 0.512987012987013,
+ "cv_f1_thr": 0.5241621200311769,
+ "cv_f1_thr_folds_mean": 0.5240364550633128,
+ "cv_f1_thr_folds_std": 0.014068216639990493,
+ "cv_f1_honest": 0.5196103256456897,
+ "cv_auc": 0.8371233607036918,
+ "test_f1": 0.5183016105417276,
+ "test_precision": 0.44923857868020306,
+ "test_recall": 0.6124567474048442,
+ "test_auc": 0.8449561764337513,
+ "test_predicted_fatal": 788,
+ "cv_secs": 5.4,
+ "params": "defaults, class_weight=balanced, early_stopping=False",
+ "notes": "work_P3_aircraft 3.3: default settings, early stopping off",
+ "cv_folds": [
+  0.5119521912350598,
+  0.505283381364073,
+  0.5288270377733598,
+  0.5290068829891839,
+  0.5451127819548872
+ ],
+ "cv_honest_folds": [
+  0.5119521912350598,
+  0.505283381364073,
+  0.5288270377733598,
+  0.5100182149362478,
+  0.541970802919708
+ ]
+}
