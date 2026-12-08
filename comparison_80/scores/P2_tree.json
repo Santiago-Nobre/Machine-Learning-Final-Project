@@ -1,0 +1,34 @@
+{
+ "model": "P2_tree",
+ "owner": "P2",
+ "method": "predict_proba",
+ "threshold": 0.66,
+ "cv_f1_default": 0.459886291850916,
+ "cv_f1_thr": 0.49415086728519564,
+ "cv_f1_thr_folds_mean": 0.4936758192416838,
+ "cv_f1_thr_folds_std": 0.02332390149437892,
+ "cv_f1_honest": 0.48317809348333973,
+ "cv_auc": 0.8075069275557176,
+ "test_f1": 0.5223529411764706,
+ "test_precision": 0.47776183644189385,
+ "test_recall": 0.5761245674740484,
+ "test_auc": 0.8293536238859924,
+ "test_predicted_fatal": 697,
+ "cv_secs": 0.9,
+ "params": "max_depth=10, min_samples_leaf=30, class_weight=balanced",
+ "notes": "decision_trees.ipynb, fixed; grid of section 3",
+ "cv_folds": [
+  0.51,
+  0.4768339768339768,
+  0.48329621380846327,
+  0.46747967479674796,
+  0.5307692307692308
+ ],
+ "cv_honest_folds": [
+  0.48092485549132946,
+  0.4696969696969697,
+  0.48329621380846327,
+  0.46747967479674796,
+  0.5144927536231884
+ ]
+}

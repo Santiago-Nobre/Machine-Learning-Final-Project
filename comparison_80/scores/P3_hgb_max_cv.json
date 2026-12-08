@@ -1,0 +1,34 @@
+{
+ "model": "P3_hgb_max_cv",
+ "owner": "P3",
+ "method": "predict_proba",
+ "threshold": 0.52,
+ "cv_f1_default": 0.5221102953730579,
+ "cv_f1_thr": 0.5229681978798587,
+ "cv_f1_thr_folds_mean": 0.523079328719294,
+ "cv_f1_thr_folds_std": 0.01844272347069184,
+ "cv_f1_honest": 0.5217173147499607,
+ "cv_auc": 0.8392545265200316,
+ "test_f1": 0.5207646671061306,
+ "test_precision": 0.4206602768903088,
+ "test_recall": 0.6833910034602076,
+ "test_auc": 0.8500372052131502,
+ "test_predicted_fatal": 939,
+ "cv_secs": 17.0,
+ "params": "learning_rate=0.03, max_iter=200, max_leaf_nodes=63, min_samples_leaf=20, l2_regularization=0.0, class_weight=balanced, early_stopping=False",
+ "notes": "work_P3_aircraft 3.5 BEST: the highest CV F1 of both grids",
+ "cv_folds": [
+  0.5359712230215827,
+  0.4926022628372498,
+  0.5382538253825383,
+  0.5106382978723404,
+  0.5379310344827586
+ ],
+ "cv_honest_folds": [
+  0.5359712230215827,
+  0.4926022628372498,
+  0.5314437555358724,
+  0.5106382978723404,
+  0.5379310344827586
+ ]
+}
